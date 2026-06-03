@@ -13,7 +13,7 @@ This plugin provides skills for building LLM-powered applications with the Anthr
 ## Defaults
 
 When generating code with these commands:
-- Always use model `claude-opus-4-6` unless the user requests otherwise
+- Always use model `claude-sonnet-4-6` unless the user requests otherwise
 - Use `thinking: {type: "adaptive"}` for anything non-trivial
 - Default to streaming for long-running requests
 - Read the `ANTHROPIC_API_KEY` from environment variables — never hardcode keys

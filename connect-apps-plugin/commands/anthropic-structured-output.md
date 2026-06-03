@@ -23,7 +23,7 @@ class ExtractedData(BaseModel):
 client = anthropic.Anthropic()
 
 response = client.messages.parse(
-    model="claude-opus-4-6",
+    model="claude-sonnet-4-6",
     max_tokens=1024,
     messages=[{
         "role": "user",
@@ -54,7 +54,7 @@ const ExtractedDataSchema = z.object({
 const client = new Anthropic();
 
 const response = await client.messages.parse({
-  model: "claude-opus-4-6",
+  model: "claude-sonnet-4-6",
   max_tokens: 1024,
   messages: [{
     role: "user",

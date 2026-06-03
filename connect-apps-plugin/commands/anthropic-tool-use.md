@@ -23,7 +23,7 @@ def example_tool(query: str) -> str:
     return f"Result for: {query}"
 
 runner = client.beta.messages.tool_runner(
-    model="claude-opus-4-6",
+    model="claude-sonnet-4-6",
     max_tokens=4096,
     tools=[example_tool],
     messages=[{"role": "user", "content": "Use the example tool to process: hello world"}],
@@ -56,7 +56,7 @@ const exampleTool = betaZodTool({
 });
 
 const finalMessage = await client.beta.messages.toolRunner({
-  model: "claude-opus-4-6",
+  model: "claude-sonnet-4-6",
   max_tokens: 4096,
   tools: [exampleTool],
   messages: [{ role: "user", content: "Use the example tool to process: hello world" }],
